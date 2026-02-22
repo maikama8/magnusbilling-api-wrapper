@@ -1,0 +1,29 @@
+{
+  "name": "magnusbilling-node",
+  "version": "1.0.0",
+  "description": "Node.js database wrapper for MagnusBilling VoIP platform",
+  "main": "index.js",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "mysql2": "^3.17.0"
+  },
+  "optionalDependencies": {
+    "ssh2": "^1.15.0"
+  },
+  "keywords": [
+    "magnusbilling",
+    "voip",
+    "billing",
+    "mysql",
+    "sip",
+    "did",
+    "cdr"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maikama8/Magnusbilling-Bot.git"
+  }
+}
