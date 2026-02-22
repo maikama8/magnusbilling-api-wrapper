@@ -104,6 +104,10 @@ The tunnel is created and managed automatically by the wrapper.
 | `pkg_cdr_summary_day` | Daily CDR summary |
 | `pkg_cdr_summary_month` | Monthly CDR summary |
 
+## Author
+
+**Zarachtech** — [GitHub](https://github.com/maikama8)
+
 ## License
 
 MIT

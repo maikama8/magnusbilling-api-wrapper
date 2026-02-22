@@ -2,6 +2,8 @@
 
 A lightweight Python database client for [MagnusBilling](https://www.magnusbilling.org/) VoIP platform. Query users, CDRs, SIP accounts, DIDs, plans, rates, trunks, and more directly from the MagnusBilling MySQL database.
 
+**Author:** [Zarachtech](https://github.com/maikama8)
+
 ## Installation
 
 ```bash

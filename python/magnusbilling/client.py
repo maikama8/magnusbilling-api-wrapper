@@ -3,6 +3,9 @@ MagnusDB - Python database wrapper for MagnusBilling.
 
 Provides direct MySQL access to all MagnusBilling tables including
 users, CDR, SIP accounts, DIDs, plans, rates, trunks, and more.
+
+Author: Zarachtech (https://github.com/maikama8)
+License: MIT
 """
 
 import os

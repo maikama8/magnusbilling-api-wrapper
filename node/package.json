@@ -21,9 +21,10 @@
     "did",
     "cdr"
   ],
+  "author": "Zarachtech (https://github.com/maikama8)",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/maikama8/Magnusbilling-Bot.git"
+    "url": "https://github.com/maikama8/magnusbilling-api-wrapper.git"
   }
 }

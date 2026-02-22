@@ -3,6 +3,9 @@
  *
  * Provides direct MySQL access to all MagnusBilling tables including
  * users, CDR, SIP accounts, DIDs, plans, rates, trunks, and more.
+ *
+ * @author Zarachtech (https://github.com/maikama8)
+ * @license MIT
  */
 
 const crypto = require('crypto');
